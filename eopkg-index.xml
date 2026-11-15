@@ -434,21 +434,7 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
 
             </RuntimeDependencies>
             <History>
-            <Update release="12">
-            <Date>2026-11-15</Date>
-            <Version>1.0.0</Version>
-            <Comment>Retrait de deb-to-eopkg du catalogue (projet archive)</Comment>
-            <Name>Julien</Name>
-            <Email>julien_solus@use.startmail.com</Email>
-            </Update>
-            <Update release="12">
-            <Date>2026-11-15</Date>
-            <Version>1.0.0</Version>
-            <Comment>Catalogue 1.0.0-12 : retrait de la fiche deb-to-eopkg (remplace par eopkg-converter)</Comment>
-            <Name>Julien</Name>
-            <Email>julien_solus@use.startmail.com</Email>
-            </Update>
-            <Update release="11">
+            <Update release="13">
             <Date>2026-11-15</Date>
             <Version>1.0.0</Version>
             <Comment>linuxon-appstream-catalog 1.0.0 : catalogue AppStream du depot (Discover / GNOME Software)</Comment>
@@ -462,8 +448,8 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Architecture>x86_64</Architecture>
             <InstalledSize>62725</InstalledSize>
             <PackageSize>63701</PackageSize>
-            <PackageHash>04df2b7ceee1272442196bb3b964f86d47197331</PackageHash>
-            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-12-1-x86_64.eopkg</PackageURI>
+            <PackageHash>df121ff03acfeed383fa7c54436b595da1ee348e</PackageHash>
+            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-13-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>linuxon-appstream-catalog</Name>
@@ -542,6 +528,13 @@ qt6-base-gui. Non officiel.]]></Description>
             <Dependency>qt6-base-gui</Dependency>
             </RuntimeDependencies>
             <History>
+            <Update release="2">
+            <Date>2026-11-15</Date>
+            <Version>0.1.1</Version>
+            <Comment>paquets non libres (unfree) et boutons sous-volume btrfs /nix</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="1">
             <Date>2026-11-15</Date>
             <Version>0.1.0</Version>
@@ -554,10 +547,10 @@ qt6-base-gui. Non officiel.]]></Description>
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>3254280</InstalledSize>
-            <PackageSize>1251609</PackageSize>
-            <PackageHash>8242831206ce071995d34bfcaadf425b6f77ef63</PackageHash>
-            <PackageURI>n/nix-manager/nix-manager-0.1.0-1-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>3291937</InstalledSize>
+            <PackageSize>1263270</PackageSize>
+            <PackageHash>fa14f699a4f7c1eebcc688ca3b7325684ba2dccf</PackageHash>
+            <PackageURI>n/nix-manager/nix-manager-0.1.1-2-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>nix-manager</Name>
