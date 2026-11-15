@@ -1,9 +1,7 @@
-> **⚠️ `deb-to-eopkg` est remplacé par [`eopkg-converter`](https://github.com/Julien684/eopkg-converter)** — convertit `.deb` **et** `.rpm`, avec interface graphique Qt6. Ce paquet est conservé pour compatibilité mais n'est plus développé.
-
 # eopkg-repo — Linuxon / Solus EOPKG Repository
 
 Repository EOPKG personnel pour les paquets Solus `amv-converter`, `btrfsmgr`,
-`btrfsmgr-gui`, `eopkg-converter`, `ollama-manager-qt` et
+`btrfsmgr-gui`, `eopkg-converter`, `nix-manager`, `ollama-manager-qt` et
 `solus-external-kernel-manager`.
 
 > **`deb-to-eopkg` a été retiré de ce dépôt.** Il est remplacé par
@@ -90,6 +88,11 @@ sudo eopkg install ollama-manager-qt
 **[solus-external-kernel-manager](https://depoa.julien68.fr/Linuxon/solus-external-kernel-manager)** — installe des noyaux CachyOS / Zen / Liquorix sur Solus (Qt6)
 ```bash
 sudo eopkg install solus-external-kernel-manager
+```
+
+**[nix-manager](https://depoa.julien68.fr/Linuxon/nix-manager)** — installe et gère Nix et ses paquets sur Solus (Qt6)
+```bash
+sudo eopkg install nix-manager
 ```
 
 **[linuxon-appstream-catalog](https://depoa.julien68.fr/Linuxon/eopkg-repo)** — métadonnées AppStream : rend les applications du dépôt visibles dans Discover / GNOME Software
@@ -226,5 +229,7 @@ Après avoir déposé un nouveau `.eopkg` dans le bon sous-dossier
 | amv-converter  | https://depoa.julien68.fr/Linuxon/amv-converter |
 | btrfsmgr       | https://depoa.julien68.fr/Linuxon/btrfsmgr |
 | btrfsmgr-gui   | https://depoa.julien68.fr/Linuxon/btrfsmgr-gui |
+| eopkg-converter | https://depoa.julien68.fr/Linuxon/eopkg-converter |
+| nix-manager    | https://depoa.julien68.fr/Linuxon/nix-manager |
 | ollama-manager-qt | https://depoa.julien68.fr/Linuxon/ollama-manager-qt |
 | solus-external-kernel-manager | https://depoa.julien68.fr/Linuxon/solus-external-kernel-manager |
