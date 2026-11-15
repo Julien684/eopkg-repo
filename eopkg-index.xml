@@ -107,10 +107,10 @@ projet BTRFS.]]></Description>
 
             </RuntimeDependencies>
             <History>
-            <Update release="15">
-            <Date>2026-11-14</Date>
-            <Version>1.1.6</Version>
-            <Comment>btrfsmgr-gui 1.1.6 initial package</Comment>
+            <Update release="16">
+            <Date>2026-11-15</Date>
+            <Version>1.1.7</Version>
+            <Comment>btrfsmgr-gui 1.1.7 initial package</Comment>
             <Name>Julien</Name>
             <Email>julien_solus@use.startmail.com</Email>
             </Update>
@@ -119,10 +119,10 @@ projet BTRFS.]]></Description>
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>1243335</InstalledSize>
-            <PackageSize>477362</PackageSize>
-            <PackageHash>52c899619fd915511f0527f248a710b7f70a1a59</PackageHash>
-            <PackageURI>b/btrfsmgr-gui/btrfsmgr-gui-1.1.6-15-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>1248525</InstalledSize>
+            <PackageSize>478910</PackageSize>
+            <PackageHash>c366217e29135df4e469d4a3334c93db3fd2ae90</PackageHash>
+            <PackageURI>b/btrfsmgr-gui/btrfsmgr-gui-1.1.7-16-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>btrfsmgr-gui</Name>
