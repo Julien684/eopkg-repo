@@ -434,7 +434,7 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
 
             </RuntimeDependencies>
             <History>
-            <Update release="20">
+            <Update release="21">
             <Date>2026-11-15</Date>
             <Version>1.0.0</Version>
             <Comment>linuxon-appstream-catalog 1.0.0 : catalogue AppStream du depot (Discover / GNOME Software)</Comment>
@@ -448,8 +448,8 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Architecture>x86_64</Architecture>
             <InstalledSize>62725</InstalledSize>
             <PackageSize>63701</PackageSize>
-            <PackageHash>f076c9ab4726125ba1592328367d4fe392eccca0</PackageHash>
-            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-20-1-x86_64.eopkg</PackageURI>
+            <PackageHash>e31fa13a2904c8b73d2c2eac3ed08ba63efc8be7</PackageHash>
+            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-21-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>linuxon-appstream-catalog</Name>
@@ -528,9 +528,17 @@ qt6-base-gui. Non officiel.]]></Description>
             <Dependency>qt6-base-gui</Dependency>
             </RuntimeDependencies>
             <History>
+            <Update release="9">
+                <Date>2026-11-15</Date>
+                <Version>0.1.8</Version>
+                <Comment>nix-manager 0.1.8 : nix profile add au lieu de install (alias deprecie)</Comment>
+                <Name>Julien</Name>
+                <Email>julien_solus@use.startmail.com</Email>
+            </Update>
+
             <Update release="8">
                 <Date>2026-11-15</Date>
-                <Version>0.1.7</Version>
+                <Version>0.1.8</Version>
                 <Comment>nix-manager 0.1.7 : correction du blocage de l installation (enveloppe et installeur homonymes)</Comment>
                 <Name>Julien</Name>
                 <Email>julien_solus@use.startmail.com</Email>
@@ -595,10 +603,10 @@ qt6-base-gui. Non officiel.]]></Description>
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>3384928</InstalledSize>
-            <PackageSize>1285917</PackageSize>
-            <PackageHash>bd2a76e726f6ec64eb63ee1a0a4dd41beb1fd8c1</PackageHash>
-            <PackageURI>n/nix-manager/nix-manager-0.1.7-8-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>3386801</InstalledSize>
+            <PackageSize>1286621</PackageSize>
+            <PackageHash>47222a438b75785126ef66eb17891f9130e797d2</PackageHash>
+            <PackageURI>n/nix-manager/nix-manager-0.1.8-9-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>nix-manager</Name>
