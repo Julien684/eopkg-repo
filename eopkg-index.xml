@@ -463,8 +463,8 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
 
             </RuntimeDependencies>
             <History>
-            <Update release="22">
-            <Date>2026-11-15</Date>
+            <Update release="23">
+            <Date>2026-11-21</Date>
             <Version>1.0.0</Version>
             <Comment>linuxon-appstream-catalog 1.0.0 : catalogue AppStream du depot (Discover / GNOME Software)</Comment>
             <Name>Julien</Name>
@@ -475,10 +475,10 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>62725</InstalledSize>
-            <PackageSize>63700</PackageSize>
-            <PackageHash>f8f7a0d17c7f900dd3b219131548cd80e09fb3d1</PackageHash>
-            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-22-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>62730</InstalledSize>
+            <PackageSize>63699</PackageSize>
+            <PackageHash>acaaa531c25c8bb9acc398d452524c4d318a7669</PackageHash>
+            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-23-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>linuxon-appstream-catalog</Name>
