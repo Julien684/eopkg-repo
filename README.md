@@ -1,8 +1,8 @@
 # eopkg-repo — Linuxon / Solus EOPKG Repository
 
 Repository EOPKG personnel pour les paquets Solus `amv-converter`, `btrfsmgr`,
-`btrfsmgr-gui`, `eopkg-converter`, `nix-manager`, `ollama-manager-qt` et
-`solus-external-kernel-manager`.
+`btrfsmgr-gui`, `eopkg-converter`, `nix-manager`, `ollama-manager-qt`,
+`solus-external-kernel-manager` et `unsloth-manager-qt`.
 
 > **`deb-to-eopkg` a été retiré de ce dépôt.** Il est remplacé par
 > **[`eopkg-converter`](https://github.com/Julien684/eopkg-converter)**,
@@ -110,6 +110,11 @@ sudo eopkg install solus-external-kernel-manager
 sudo eopkg install nix-manager
 ```
 
+**[unsloth-manager-qt](https://depoa.julien68.fr/Linuxon/unsloth-manager-qt)** — interface Qt6 pour gérer un serveur Unsloth Studio : modèles, VRAM/RAM et contexte (moniteur GPU/CPU/RAM)
+```bash
+sudo eopkg install unsloth-manager-qt
+```
+
 **[linuxon-appstream-catalog](https://depoa.julien68.fr/Linuxon/eopkg-repo)** — métadonnées AppStream : rend les applications du dépôt visibles dans Discover / GNOME Software
 ```bash
 sudo eopkg install linuxon-appstream-catalog
@@ -148,7 +153,10 @@ eopkg-repo/
 ├── tools/                     ← gen_appstream.py, build_appstream_eopkg.py, sync_index.py
 ├── l/
 │   └── linuxon-appstream-catalog/
-│       └── linuxon-appstream-catalog-1.0.0-1-1-x86_64.eopkg
+│       └── linuxon-appstream-catalog-1.0.0-25-1-x86_64.eopkg
+├── u/
+│   └── unsloth-manager-qt/
+│       └── unsloth-manager-qt-0.1.9-10-x86_64.eopkg
 ├── b/
 │   ├── btrfsmgr/
 │   │   └── btrfsmgr-1.0.13-2-1-x86_64.eopkg
@@ -248,3 +256,4 @@ Après avoir déposé un nouveau `.eopkg` dans le bon sous-dossier
 | nix-manager    | https://depoa.julien68.fr/Linuxon/nix-manager |
 | ollama-manager-qt | https://depoa.julien68.fr/Linuxon/ollama-manager-qt |
 | solus-external-kernel-manager | https://depoa.julien68.fr/Linuxon/solus-external-kernel-manager |
+| unsloth-manager-qt | https://depoa.julien68.fr/Linuxon/unsloth-manager-qt |

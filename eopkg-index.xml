@@ -477,15 +477,8 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
 
             </RuntimeDependencies>
             <History>
-            <Update release="24">
-            <Date>2026-11-23</Date>
-            <Version>1.0.0</Version>
-            <Comment>catalogue AppStream : ollama-manager-qt 0.2.0 (onglet Modelfiles)</Comment>
-            <Name>Julien</Name>
-            <Email>julien_solus@use.startmail.com</Email>
-            </Update>
-            <Update release="23">
-            <Date>2026-11-21</Date>
+            <Update release="25">
+            <Date>2026-12-02</Date>
             <Version>1.0.0</Version>
             <Comment>linuxon-appstream-catalog 1.0.0 : catalogue AppStream du depot (Discover / GNOME Software)</Comment>
             <Name>Julien</Name>
@@ -496,10 +489,10 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>62730</InstalledSize>
-            <PackageSize>63696</PackageSize>
-            <PackageHash>32c5c1db456ef65475cf29dffe3546441362a2a3</PackageHash>
-            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-24-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>77235</InstalledSize>
+            <PackageSize>78356</PackageSize>
+            <PackageHash>2431ca6f1aa7f1c6b14e8ebfdaf843cffe6c0888</PackageHash>
+            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-25-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>linuxon-appstream-catalog</Name>
@@ -672,6 +665,53 @@ qt6-base-gui. Non officiel.]]></Description>
                 <Packager>
                     <Name>Julien</Name>
                     <Email>julien_solus@use.startmail.com</Email>
+                </Packager>
+            </Source>
+        </Package>
+        <Package>
+            <Name>unsloth-manager-qt</Name>
+            <Summary xml:lang="en"><![CDATA[Qt6 GUI for managing Unsloth Studio models, VRAM/RAM, and model context]]></Summary>
+            <Summary xml:lang="fr"><![CDATA[Qt6 GUI pour gérer des modèles Unsloth Studio, VRAM/RAM, et le contexte du modèle]]></Summary>
+            <Description xml:lang="en"><![CDATA[Qt6 GUI for managing Unsloth Studio models, VRAM/RAM, and model context
+Unsloth Studio Manager is a graphical tool to manage an Unsloth Studio server: list available models, monitor GPU/CPU/RAM usage, load and unload models, and check/install GGUF model updates.]]></Description>
+            <Description xml:lang="fr"><![CDATA[Qt6 GUI pour gérer des modèles Unsloth Studio, VRAM/RAM, et le contexte du modèle
+Unsloth Studio Manager est un outil graphique Qt6 pour gérer un serveur Unsloth Studio : lister des modèles disponibles, surveiller l'usage GPU/CPU/RAM, charger et décharger des modèles, et vérifier/installer les mises à jour GGUF.]]></Description>
+            <PartOf>utils</PartOf>
+            <License>GPL-3.0-or-later</License>
+            <RuntimeDependencies>
+
+            </RuntimeDependencies>
+            <History>
+            <Update release="10">
+            <Date>2026-12-01</Date>
+            <Version>0.1.9</Version>
+            <Comment>Remove the Fine-tuning + Chat tab: the app now exposes only the Gestion and Moniteur tabs.</Comment>
+            <Name>Julien</Name>
+            <Email>julien@depoa.julien68.fr</Email>
+            </Update>
+            <Update release="1">
+            <Date>2026-11-28</Date>
+            <Version>0.1.0</Version>
+            <Comment>Initial release.</Comment>
+            <Name>Julien</Name>
+            <Email>julien@depoa.julien68.fr</Email>
+            </Update>
+            </History>
+            <BuildHost>solus-local</BuildHost>
+            <Distribution>Solus</Distribution>
+            <DistributionRelease>1</DistributionRelease>
+            <Architecture>x86_64</Architecture>
+            <InstalledSize>2837181</InstalledSize>
+            <PackageSize>1135365</PackageSize>
+            <PackageHash>2e32a412c9a7f981d405652a54814be302ee3888</PackageHash>
+            <PackageURI>u/unsloth-manager-qt/unsloth-manager-qt-0.1.9-10-x86_64.eopkg</PackageURI>
+            <PackageFormat>1.2</PackageFormat>
+            <Source>
+                <Name>unsloth-manager-qt</Name>
+                <Homepage>https://depoa.julien68.fr/Linuxon/unsloth-manager-qt</Homepage>
+                <Packager>
+                    <Name>Julien</Name>
+                    <Email>julien@depoa.julien68.fr</Email>
                 </Packager>
             </Source>
         </Package>
