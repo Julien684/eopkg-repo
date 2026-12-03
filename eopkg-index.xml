@@ -351,13 +351,14 @@ dépendance runtime à part qt6-base (fourni par le système). Non officiel.]]><
         </Package>
         <Package>
             <Name>solus-external-kernel-manager</Name>
-            <Summary xml:lang="en"><![CDATA[Graphical Qt6 manager to install external kernels (CachyOS, Zen, Liquorix) on Solus - experimental]]></Summary>
-            <Summary xml:lang="fr"><![CDATA[Gestionnaire graphique (Qt6) des noyaux externes (CachyOS, Zen, Liquorix) + compilation depuis kernel.org pour Solus - experimental]]></Summary>
+            <Summary xml:lang="en"><![CDATA[Graphical Qt6 manager to install external kernels (CachyOS, CachyOS EAC, Zen, Liquorix) on Solus - experimental]]></Summary>
+            <Summary xml:lang="fr"><![CDATA[Gestionnaire graphique (Qt6) des noyaux externes (CachyOS, CachyOS EAC, Zen, Liquorix) + compilation depuis kernel.org pour Solus - experimental]]></Summary>
             <Description xml:lang="en"><![CDATA[solus-external-kernel-manager is a small graphical Qt6 manager that
-installs external kernels on a Solus distribution. Three providers are
+installs external kernels on a Solus distribution. Four providers are
 supported, each in its own tab: CachyOS (CachyOS repository, x86_64_v4
-generation with fallback to the previous one), Zen (Arch extra repository)
-and Liquorix (liquorix.net). The application reads the repository database,
+generation with fallback to the previous one), CachyOS EAC
+(linux-cachyos-eac, configured for Easy Anti-Cheat, x86_64/cachyos
+generation), Zen (Arch extra repository) and Liquorix (liquorix.net). The application reads the repository database,
 lists the available kernels, downloads the .pkg.tar.zst package with SHA256
 verification, then installs the modules, vmlinuz, initrd (dracut) and the
 systemd-boot/clr-boot-manager boot entry. The internal package layout is
@@ -366,10 +367,11 @@ A CLI mode is provided (--install, --fetch-test). Experimental project,
 vibe-coded. Unofficial; not affiliated with Solus, CachyOS, the Zen kernel
 or Liquorix.]]></Description>
             <Description xml:lang="fr"><![CDATA[solus-external-kernel-manager est un petit gestionnaire graphique
-(Qt6) qui installe des noyaux externes sur une distribution Solus. Trois
+(Qt6) qui installe des noyaux externes sur une distribution Solus. Quatre
 fournisseurs sont pris en charge, chacun dans son onglet : CachyOS (depot
 CachyOS, generation x86_64_v4 avec repli sur l'ancienne generation),
-Zen (depot Arch extra) et Liquorix (liquorix.net). L'application lit la base
+CachyOS EAC (linux-cachyos-eac, configure pour Easy Anti-Cheat, generation
+x86_64/cachyos), Zen (depot Arch extra) et Liquorix (liquorix.net). L'application lit la base
 du depot, liste les noyaux disponibles, telecharge le paquet .pkg.tar.zst
 avec verification SHA256, puis installe modules, vmlinuz, initrd (dracut)
 et l'entree de boot systemd-boot/clr-boot-manager. La structure interne du
@@ -383,6 +385,13 @@ Solus ni aux projets CachyOS, Zen ou Liquorix.]]></Description>
             <Dependency>dracut</Dependency>
             </RuntimeDependencies>
             <History>
+            <Update release="24">
+                <Date>2026-12-03</Date>
+                <Version>0.2.0</Version>
+                <Comment>solus-external-kernel-manager 0.2.0 rel24 : nouvel onglet CachyOS EAC (linux-cachyos-eac, noyau configure pour Easy Anti-Cheat, depot x86_64/cachyos) avec repertoire EFI dedie com.cachyos.eac, CLI --install cachyos-eac</Comment>
+                <Name>Julien</Name>
+                <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="23">
                 <Date>2026-11-21</Date>
                 <Version>0.2.0</Version>
@@ -437,10 +446,10 @@ Solus ni aux projets CachyOS, Zen ou Liquorix.]]></Description>
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>4281581</InstalledSize>
-            <PackageSize>1588207</PackageSize>
-            <PackageHash>25dc15e1aaec0b09e42df852830c7a0c681feb5e</PackageHash>
-            <PackageURI>s/solus-external-kernel-manager/solus-external-kernel-manager-0.2.0-23-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>4283668</InstalledSize>
+            <PackageSize>1589164</PackageSize>
+            <PackageHash>362709ae19e95090b383f32b4e17980b9399d2be</PackageHash>
+            <PackageURI>s/solus-external-kernel-manager/solus-external-kernel-manager-0.2.0-24-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>solus-external-kernel-manager</Name>
@@ -484,6 +493,13 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
 
             </RuntimeDependencies>
             <History>
+            <Update release="25">
+            <Date>2026-12-03</Date>
+            <Version>1.0.0</Version>
+            <Comment>catalogue AppStream du depot : fiche Solus External Kernel Manager mise a jour (CachyOS EAC, quatre onglets)</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="24">
             <Date>2026-11-23</Date>
             <Version>1.0.0</Version>
@@ -503,10 +519,10 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>62734</InstalledSize>
-            <PackageSize>63691</PackageSize>
-            <PackageHash>b96e27a149e77ab46856df18b070d9624b2678b1</PackageHash>
-            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-24-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>62742</InstalledSize>
+            <PackageSize>63715</PackageSize>
+            <PackageHash>62f455a36394b73f4a1f17e1a911b34b82500c29</PackageHash>
+            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-25-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>linuxon-appstream-catalog</Name>

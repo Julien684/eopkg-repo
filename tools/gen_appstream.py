@@ -83,7 +83,7 @@ APPS = [
          shot=("ollama-manager-qt", "screenshot.png")),
     dict(pkg="solus-external-kernel-manager",
          id="fr.julien68.SolusExternalKernelManager",
-         keywords=["kernel", "cachyos", "zen", "liquorix", "boot"],
+         keywords=["kernel", "cachyos", "eac", "zen", "liquorix", "boot"],
          shot=("solus-external-kernel-manager", "screenshot.png")),
     dict(pkg="eopkg-converter", id="fr.julien68.EopkgConverter",
          keywords=["deb", "rpm", "eopkg", "package", "convert", "solus"],
