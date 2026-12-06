@@ -1,8 +1,9 @@
 # eopkg-repo — Linuxon / Solus EOPKG Repository
 
-Repository EOPKG personnel pour les paquets Solus `amv-converter`, `btrfsmgr`,
-`btrfsmgr-gui`, `eopkg-converter`, `nix-manager`, `ollama-manager-qt`,
-`solus-external-kernel-manager` et `unsloth-manager-qt`.
+Repository EOPKG personnel pour les paquets Solus `amv-converter`,
+`btrfsmgr`, `btrfsmgr-gui`, `easy-video-compressor`, `eopkg-converter`,
+`nix-manager`, `ollama-manager-qt`, `solus-external-kernel-manager` et
+`unsloth-manager-qt`.
 
 > **`deb-to-eopkg` a été retiré de ce dépôt.** Il est remplacé par
 > **[`eopkg-converter`](https://github.com/Julien684/eopkg-converter)**,
@@ -88,6 +89,11 @@ sudo eopkg install btrfsmgr
 **[btrfsmgr-gui](https://depoa.julien68.fr/Linuxon/btrfsmgr-gui)** — interface graphique de btrfsmgr (Qt6)
 ```bash
 sudo eopkg install btrfsmgr-gui
+```
+
+**[easy-video-compressor](https://depoa.julien68.fr/Linuxon/easy-video-compressor)** — ré-encodeur vidéo simple : taille cible, préréglages de résolution, FPS, GPU, lecteur embarqué et découpe de scènes (clone de tinyvid, Qt6)
+```bash
+sudo eopkg install easy-video-compressor
 ```
 
 **[eopkg-converter](https://depoa.julien68.fr/Linuxon/eopkg-converter)** — convertit un `.deb` ou un `.rpm` en `.eopkg`, avec interface graphique Qt6. **Remplace `deb-to-eopkg`** (archivé).
@@ -253,6 +259,7 @@ Après avoir déposé un nouveau `.eopkg` dans le bon sous-dossier
 | btrfsmgr       | https://depoa.julien68.fr/Linuxon/btrfsmgr |
 | btrfsmgr-gui   | https://depoa.julien68.fr/Linuxon/btrfsmgr-gui |
 | eopkg-converter | https://depoa.julien68.fr/Linuxon/eopkg-converter |
+| easy-video-compressor | https://depoa.julien68.fr/Linuxon/easy-video-compressor |
 | nix-manager    | https://depoa.julien68.fr/Linuxon/nix-manager |
 | ollama-manager-qt | https://depoa.julien68.fr/Linuxon/ollama-manager-qt |
 | solus-external-kernel-manager | https://depoa.julien68.fr/Linuxon/solus-external-kernel-manager |

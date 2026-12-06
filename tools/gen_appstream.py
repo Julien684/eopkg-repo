@@ -93,6 +93,10 @@ APPS = [
          shot=("nix-manager", "screenshot.png")),
     dict(pkg="unsloth-manager-qt", id="fr.julien68.UnslothStudioManager",
          keywords=["unsloth", "llm", "model", "gpu", "ai"]),
+    dict(pkg="easy-video-compressor", id="fr.julien68.EasyVideoCompressor",
+         keywords=["video", "compress", "encode", "cut", "ffmpeg", "tinyvid"],
+         stock="video-x-generic",
+         shot=("easy-video-compressor", "assets/screenshot.png")),
 ]
 
 ICON_SIZES = (48, 64, 128)
