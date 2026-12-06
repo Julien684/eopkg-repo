@@ -91,6 +91,11 @@ APPS = [
     dict(pkg="nix-manager", id="fr.julien68.NixManager",
          keywords=["nix", "nixpkgs", "flake", "package", "solus"],
          shot=("nix-manager", "screenshot.png")),
+    dict(pkg="unsloth-manager-qt", id="fr.julien68.UnslothStudioManager",
+         keywords=["unsloth", "llm", "model", "gpu", "ai"]),
+    dict(pkg="easy-video-compressor", id="fr.julien68.EasyVideoCompressor",
+         keywords=["video", "compress", "encode", "cut", "ffmpeg", "tinyvid"],
+         shot=("easy-video-compressor", "assets/screenshot.png")),
 ]
 
 ICON_SIZES = (48, 64, 128)

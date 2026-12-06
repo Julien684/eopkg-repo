@@ -1,8 +1,8 @@
 # eopkg-repo — Linuxon / Solus EOPKG Repository
 
 Repository EOPKG personnel pour les paquets Solus `amv-converter`, `btrfsmgr`,
-`btrfsmgr-gui`, `eopkg-converter`, `nix-manager`, `ollama-manager-qt` et
-`solus-external-kernel-manager`.
+`btrfsmgr-gui`, `easy-video-compressor`, `eopkg-converter`, `nix-manager`,
+`ollama-manager-qt`, `solus-external-kernel-manager` et `unsloth-manager-qt`.
 
 > **`deb-to-eopkg` a été retiré de ce dépôt.** Il est remplacé par
 > **[`eopkg-converter`](https://github.com/Julien684/eopkg-converter)**,
@@ -90,6 +90,11 @@ sudo eopkg install btrfsmgr
 sudo eopkg install btrfsmgr-gui
 ```
 
+**[easy-video-compressor](https://github.com/Julien684/easy-video-compressor)** — ré-encodeur vidéo simple : taille de fichier cible, préréglages de résolution, FPS, GPU, lecteur embarqué et découpe de scènes (clone de tinyvid, Qt6)
+```bash
+sudo eopkg install easy-video-compressor
+```
+
 **[eopkg-converter](https://github.com/Julien684/eopkg-converter)** — convertit un `.deb` ou un `.rpm` en `.eopkg`, avec interface graphique Qt6. **Remplace `deb-to-eopkg`** (archivé).
 ```bash
 sudo eopkg install eopkg-converter
@@ -108,6 +113,11 @@ sudo eopkg install solus-external-kernel-manager
 **[nix-manager](https://github.com/Julien684/nix-manager)** — installe et gère Nix et ses paquets sur Solus (Qt6)
 ```bash
 sudo eopkg install nix-manager
+```
+
+**[unsloth-manager-qt](https://github.com/Julien684/unsloth-manager-qt)** — interface Qt6 pour gérer un serveur Unsloth Studio : modèles, VRAM/RAM, chargement/déchargement et mises à jour GGUF (moniteur GPU/CPU/RAM)
+```bash
+sudo eopkg install unsloth-manager-qt
 ```
 
 **[linuxon-appstream-catalog](https://github.com/Julien684/eopkg-repo)** — métadonnées AppStream : rend les applications du dépôt visibles dans Discover / GNOME Software
@@ -197,11 +207,15 @@ fr.julien68.BtrfsManager`), puis relancer Discover.
 **Régénérer le catalogue** (après ajout ou mise à jour d'un paquet) :
 
 ```bash
-python3 tools/gen_appstream.py            # appstream/linuxon-main.xml.gz + appstream/metainfo/
+AS_HOST=github python3 tools/gen_appstream.py   # appstream/linuxon-main.xml.gz + appstream/metainfo/
 # incrémenter RELEASE dans tools/build_appstream_eopkg.py
 python3 tools/build_appstream_eopkg.py    # l/linuxon-appstream-catalog/*.eopkg
 python3 tools/sync_index.py linuxon-appstream-catalog
 ```
+
+> Ici, `AS_HOST=github` fait pointer les liens du catalogue (homepage, captures
+> d'écran) vers `github.com/Julien684/…` et `raw.githubusercontent.com` — le
+> miroir Gitea, lui, utilise `AS_HOST=gitea` (défaut) avec `depoa.julien68.fr`.
 
 `tools/gen_appstream.py` déduit nom, résumé, catégories et icône du `.desktop`
 et des icônes embarqués dans le `.eopkg` le plus récent, et prend version,
@@ -244,7 +258,9 @@ Après avoir déposé un nouveau `.eopkg` dans le bon sous-dossier
 | amv-converter  | https://github.com/Julien684/amv-converter |
 | btrfsmgr       | https://github.com/Julien684/btrfsmgr |
 | btrfsmgr-gui   | https://github.com/Julien684/btrfsmgr-gui |
+| easy-video-compressor | https://github.com/Julien684/easy-video-compressor |
 | eopkg-converter | https://github.com/Julien684/eopkg-converter |
 | nix-manager    | https://github.com/Julien684/nix-manager |
 | ollama-manager-qt | https://github.com/Julien684/ollama-manager-qt |
 | solus-external-kernel-manager | https://github.com/Julien684/solus-external-kernel-manager |
+| unsloth-manager-qt | https://github.com/Julien684/unsloth-manager-qt |

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>fr.julien68.EasyVideoCompressor</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="fr.julien68"><name>Linuxon</name></developer>
+  <name>Easy Video Compressor</name>
+  <summary>Simple video re-encoder: target file size, resolution presets, FPS, GPU encoding, embedded player and scene cutting (tinyvid clone)</summary>
+  <summary xml:lang="fr">Ré-encodeur vidéo simple : taille de fichier cible, préréglages de résolution, FPS, GPU, lecteur embarqué et découpe de scènes</summary>
+  <launchable type="desktop-id">easy-video-compressor.desktop</launchable>
+  <icon type="stock">easy-video-compressor</icon>
+  <url type="homepage">https://github.com/Julien684/easy-video-compressor</url>
+  <content_rating type="oars-1.1"/>
+  <description>
+    <p>easy-video-compressor is a simple video re-encoder, a Rust / Qt6 clone of tinyvid. Two tabs: Compress targets a file size in MB and computes the video bitrate automatically from the duration, with optional forced resolution (width), resolution presets (4K, 1080p, 720p, 480p), a keep-aspect- ratio option with a dynamically updated height, forced FPS, GPU encoding (VAAPI, NVENC, QSV) or CPU (libx264), adjustable quality preset and audio bitrate, and a configurable output folder (defaults to the source folder, output named [name]-compresser.mp4). Cut provides an embedded video player (play/pause/stop, seek slider, timecode, volume) with mark start/end buttons, a segment list, and produces a file containing only the kept segments, re-encoded frame-accurately (trim + concat filter), on CPU or GPU. Media processing relies on ffmpeg / ffprobe (auto-detected). The UI is 100% Qt6 (qtrs crate). Requires ffmpeg and Qt6 (qt6-base-gui and qt6-multimedia on Solus).</p>
+    <p xml:lang="fr">easy-video-compressor est un ré-encodeur vidéo simple, clone de tinyvid en Rust / Qt6. Deux onglets : Compresser vise une taille de fichier en Mo et calcule tout seul le débit vidéo à partir de la durée, avec en option une résolution imposée (largeur), des préréglages de résolution (4K, 1080p, 720p, 480p), une option de conservation du ratio avec hauteur mise à jour dynamiquement, des FPS imposés, un encodage GPU (VAAPI, NVENC, QSV) ou CPU (libx264), un préréglage de qualité et un débit audio réglables, plus un dossier de sortie configurable (par défaut celui du fichier source, sortie nommée [nom]-compresser.mp4). Couper fournit un lecteur vidéo embarqué (lecture/pause/stop, slider de position, timecode, volume) avec des boutons de marquage début/fin, une liste de segments, et produit un fichier contenant uniquement les passages retenus, ré-encodés avec précision (filtre trim + concat), sur CPU ou GPU. Le traitement média s'appuie sur ffmpeg / ffprobe (détection automatique). L'interface est 100 % Qt6 (crate qtrs). Nécessite ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).</p>
+  </description>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Video</category>
+  </categories>
+  <keywords>
+    <keyword>video</keyword>
+    <keyword>compress</keyword>
+    <keyword>encode</keyword>
+    <keyword>cut</keyword>
+    <keyword>ffmpeg</keyword>
+    <keyword>tinyvid</keyword>
+  </keywords>
+  <screenshots>
+    <screenshot type="default">
+      <image type="source">https://raw.githubusercontent.com/Julien684/easy-video-compressor/main/assets/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.3.1" date="2026-12-06"/>
+  </releases>
+</component>

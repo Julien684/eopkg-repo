@@ -493,22 +493,8 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
 
             </RuntimeDependencies>
             <History>
-            <Update release="25">
-            <Date>2026-12-03</Date>
-            <Version>1.0.0</Version>
-            <Comment>catalogue AppStream du depot : fiche Solus External Kernel Manager mise a jour (CachyOS EAC, quatre onglets)</Comment>
-            <Name>Julien</Name>
-            <Email>julien_solus@use.startmail.com</Email>
-            </Update>
-            <Update release="24">
-            <Date>2026-11-23</Date>
-            <Version>1.0.0</Version>
-            <Comment>catalogue AppStream : ollama-manager-qt 0.2.0</Comment>
-            <Name>Julien</Name>
-            <Email>julien_solus@use.startmail.com</Email>
-            </Update>
-            <Update release="22">
-            <Date>2026-11-15</Date>
+            <Update release="26">
+            <Date>2026-12-06</Date>
             <Version>1.0.0</Version>
             <Comment>linuxon-appstream-catalog 1.0.0 : catalogue AppStream du depot (Discover / GNOME Software)</Comment>
             <Name>Julien</Name>
@@ -519,10 +505,10 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>62742</InstalledSize>
-            <PackageSize>63715</PackageSize>
-            <PackageHash>62f455a36394b73f4a1f17e1a911b34b82500c29</PackageHash>
-            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-25-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>85461</InstalledSize>
+            <PackageSize>86623</PackageSize>
+            <PackageHash>dca9b73773637cbf12d00eb5dbfe5ff338165bcc</PackageHash>
+            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-26-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>linuxon-appstream-catalog</Name>
@@ -696,6 +682,127 @@ qt6-base-gui. Non officiel.]]></Description>
                 <Packager>
                     <Name>Julien</Name>
                     <Email>julien_solus@use.startmail.com</Email>
+                </Packager>
+            </Source>
+        </Package>
+        <Package>
+            <Name>easy-video-compressor</Name>
+            <Summary xml:lang="en"><![CDATA[Simple video re-encoder: target file size, resolution presets, FPS, GPU encoding, embedded player and scene cutting (tinyvid clone)]]></Summary>
+            <Summary xml:lang="fr"><![CDATA[Ré-encodeur vidéo simple : taille de fichier cible, préréglages de résolution, FPS, GPU, lecteur embarqué et découpe de scènes]]></Summary>
+            <Description xml:lang="en"><![CDATA[easy-video-compressor is a simple video re-encoder, a Rust / Qt6
+clone of tinyvid. Two tabs: Compress targets a file size in MB and computes
+the video bitrate automatically from the duration, with optional forced
+resolution (width), resolution presets (4K, 1080p, 720p, 480p), a keep-aspect-
+ratio option with a dynamically updated height, forced FPS, GPU encoding
+(VAAPI, NVENC, QSV) or CPU (libx264), adjustable quality preset and audio
+bitrate, and a configurable output folder (defaults to the source folder,
+output named [name]-compresser.mp4). Cut provides an embedded video player
+(play/pause/stop, seek slider, timecode, volume) with mark start/end buttons,
+a segment list, and produces a file containing only the kept segments,
+re-encoded frame-accurately (trim + concat filter), on CPU or GPU. Media
+processing relies on ffmpeg / ffprobe (auto-detected). The UI is 100% Qt6
+(qtrs crate). Requires ffmpeg and Qt6 (qt6-base-gui and qt6-multimedia on
+Solus).]]></Description>
+            <Description xml:lang="fr"><![CDATA[easy-video-compressor est un ré-encodeur vidéo simple, clone de
+tinyvid en Rust / Qt6. Deux onglets : Compresser vise une taille de fichier en
+Mo et calcule tout seul le débit vidéo à partir de la durée, avec en option une
+résolution imposée (largeur), des préréglages de résolution (4K, 1080p, 720p,
+480p), une option de conservation du ratio avec hauteur mise à jour
+dynamiquement, des FPS imposés, un encodage GPU (VAAPI, NVENC, QSV) ou CPU
+(libx264), un préréglage de qualité et un débit audio réglables, plus un
+dossier de sortie configurable (par défaut celui du fichier source, sortie
+nommée [nom]-compresser.mp4). Couper fournit un lecteur vidéo embarqué
+(lecture/pause/stop, slider de position, timecode, volume) avec des boutons de
+marquage début/fin, une liste de segments, et produit un fichier contenant
+uniquement les passages retenus, ré-encodés avec précision (filtre trim +
+concat), sur CPU ou GPU. Le traitement média s'appuie sur ffmpeg / ffprobe
+(détection automatique). L'interface est 100 % Qt6 (crate qtrs). Nécessite
+ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
+            <PartOf>audiovideo</PartOf>
+            <License>GPL-3.0-or-later</License>
+            <RuntimeDependencies>
+            <Dependency>qt6-base-gui</Dependency>
+            <Dependency>qt6-multimedia</Dependency>
+            <Dependency>ffmpeg</Dependency>
+            </RuntimeDependencies>
+            <History>
+            <Update release="1">
+            <Date>2026-12-06</Date>
+            <Version>0.3.1</Version>
+            <Comment>easy-video-compressor 0.3.1 initial package</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
+            </History>
+            <BuildHost>solus-local</BuildHost>
+            <Distribution>Solus</Distribution>
+            <DistributionRelease>1</DistributionRelease>
+            <Architecture>x86_64</Architecture>
+            <InstalledSize>1239233</InstalledSize>
+            <PackageSize>394257</PackageSize>
+            <PackageHash>f572cc293de44d6af0eef119b45ccf0e1973f919</PackageHash>
+            <PackageURI>e/easy-video-compressor/easy-video-compressor-0.3.1-1-1-x86_64.eopkg</PackageURI>
+            <PackageFormat>1.2</PackageFormat>
+            <Source>
+                <Name>easy-video-compressor</Name>
+                <Homepage>https://github.com/Julien684/easy-video-compressor</Homepage>
+                <Packager>
+                    <Name>Julien</Name>
+                    <Email>julien_solus@use.startmail.com</Email>
+                </Packager>
+            </Source>
+        </Package>
+        <Package>
+            <Name>unsloth-manager-qt</Name>
+            <Summary xml:lang="en"><![CDATA[Qt6 GUI for managing Unsloth Studio models, VRAM/RAM, and model context]]></Summary>
+            <Summary xml:lang="fr"><![CDATA[Qt6 GUI pour gérer des modèles Unsloth Studio, VRAM/RAM, et le contexte du modèle]]></Summary>
+            <Description xml:lang="en"><![CDATA[Qt6 GUI for managing Unsloth Studio models, VRAM/RAM, and model context
+Unsloth Studio Manager is a graphical tool to manage an Unsloth Studio server: list available models, monitor GPU/CPU/RAM usage, load and unload models, and check/install GGUF model updates.]]></Description>
+            <Description xml:lang="fr"><![CDATA[Qt6 GUI pour gérer des modèles Unsloth Studio, VRAM/RAM, et le contexte du modèle
+Unsloth Studio Manager est un outil graphique Qt6 pour gérer un serveur Unsloth Studio : lister des modèles disponibles, surveiller l'usage GPU/CPU/RAM, charger et décharger des modèles, et vérifier/installer les mises à jour GGUF.]]></Description>
+            <PartOf>utils</PartOf>
+            <License>GPL-3.0-or-later</License>
+            <RuntimeDependencies>
+
+            </RuntimeDependencies>
+            <History>
+            <Update release="12">
+            <Date>2026-12-06</Date>
+            <Version>0.1.11</Version>
+            <Comment>Add an RPM package for Fedora/RHEL and openSUSE alongside the .deb and .eopkg. Model filter field (name, id or quantization, live filtering) and last-updated dates in the available-models and safetensors cache lists.</Comment>
+            <Name>Julien</Name>
+            <Email>julien@depoa.julien68.fr</Email>
+            </Update>
+            <Update release="10">
+            <Date>2026-12-01</Date>
+            <Version>0.1.9</Version>
+            <Comment>Remove the Fine-tuning + Chat tab: the app now exposes only the Gestion and Moniteur tabs.</Comment>
+            <Name>Julien</Name>
+            <Email>julien@depoa.julien68.fr</Email>
+            </Update>
+            <Update release="1">
+            <Date>2026-11-28</Date>
+            <Version>0.1.0</Version>
+            <Comment>Initial release.</Comment>
+            <Name>Julien</Name>
+            <Email>julien@depoa.julien68.fr</Email>
+            </Update>
+            </History>
+            <BuildHost>solus-local</BuildHost>
+            <Distribution>Solus</Distribution>
+            <DistributionRelease>1</DistributionRelease>
+            <Architecture>x86_64</Architecture>
+            <InstalledSize>2849128</InstalledSize>
+            <PackageSize>1140414</PackageSize>
+            <PackageHash>66d3758849bf11073f42bf9e9f9f13fc68081948</PackageHash>
+            <PackageURI>u/unsloth-manager-qt/unsloth-manager-qt-0.1.11-12-x86_64.eopkg</PackageURI>
+            <PackageFormat>1.2</PackageFormat>
+            <Source>
+                <Name>unsloth-manager-qt</Name>
+                <Homepage>https://github.com/Julien684/unsloth-manager-qt</Homepage>
+                <Packager>
+                    <Name>Julien</Name>
+                    <Email>julien@depoa.julien68.fr</Email>
                 </Packager>
             </Source>
         </Package>

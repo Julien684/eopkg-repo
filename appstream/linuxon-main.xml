@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<components version="1.0" origin="linuxon-main" time="2026-12-03T00:00:00Z">
+<components version="1.0" origin="linuxon-main" time="2026-12-06T00:00:00Z">
 <component type="desktop-application">
   <id>fr.julien68.AmvConverter</id>
   <name>AMV Converter</name>
@@ -110,6 +110,35 @@
   <screenshots>
     <screenshot type="default">
       <image type="source">https://raw.githubusercontent.com/Julien684/nix-manager/main/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+</component>
+<component type="desktop-application">
+  <id>fr.julien68.UnslothStudioManager</id>
+  <name>Unsloth Studio Manager</name>
+  <summary>Qt6 GUI for managing Unsloth Studio models, VRAM/RAM, and model context</summary>
+  <pkgname>unsloth-manager-qt</pkgname>
+  <developer id="fr.julien68"><name>Linuxon</name></developer>
+  <icon type="cached" width="128" height="128">unsloth-manager-qt_fr.julien68.UnslothStudioManager.png</icon>
+  <categories>
+    <category>Development</category>
+    <category>Utility</category>
+  </categories>
+</component>
+<component type="desktop-application">
+  <id>fr.julien68.EasyVideoCompressor</id>
+  <name>Easy Video Compressor</name>
+  <summary>Simple video re-encoder: target file size, resolution presets, FPS, GPU encoding, embedded player and scene cutting (tinyvid clone)</summary>
+  <pkgname>easy-video-compressor</pkgname>
+  <developer id="fr.julien68"><name>Linuxon</name></developer>
+  <icon type="cached" width="128" height="128">easy-video-compressor_easy-video-compressor.png</icon>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Video</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <image type="source">https://raw.githubusercontent.com/Julien684/easy-video-compressor/main/assets/screenshot.png</image>
     </screenshot>
   </screenshots>
 </component>
