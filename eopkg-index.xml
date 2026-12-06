@@ -500,7 +500,7 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
 
             </RuntimeDependencies>
             <History>
-            <Update release="27">
+            <Update release="28">
             <Date>2026-12-06</Date>
             <Version>1.0.0</Version>
             <Comment>linuxon-appstream-catalog 1.0.0 : catalogue AppStream du depot (Discover / GNOME Software)</Comment>
@@ -512,10 +512,10 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>77382</InstalledSize>
-            <PackageSize>78497</PackageSize>
-            <PackageHash>761a55a22e6e87532c31491e571ca842cf664d53</PackageHash>
-            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-27-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>85457</InstalledSize>
+            <PackageSize>86634</PackageSize>
+            <PackageHash>c97499f6b43efa44b319c81e671e1576e5cc2e6e</PackageHash>
+            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-28-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>linuxon-appstream-catalog</Name>
@@ -781,8 +781,8 @@ ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
             <History>
             <Update release="1">
             <Date>2026-12-06</Date>
-            <Version>0.3.0</Version>
-            <Comment>easy-video-compressor 0.3.0 initial package</Comment>
+            <Version>0.3.1</Version>
+            <Comment>easy-video-compressor 0.3.1 initial package</Comment>
             <Name>Julien</Name>
             <Email>julien_solus@use.startmail.com</Email>
             </Update>
@@ -791,10 +791,10 @@ ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>1169611</InstalledSize>
-            <PackageSize>342280</PackageSize>
-            <PackageHash>72c52f87bde14dab80fa23e20d4a970f0e448563</PackageHash>
-            <PackageURI>e/easy-video-compressor/easy-video-compressor-0.3.0-1-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>1239233</InstalledSize>
+            <PackageSize>394257</PackageSize>
+            <PackageHash>f572cc293de44d6af0eef119b45ccf0e1973f919</PackageHash>
+            <PackageURI>e/easy-video-compressor/easy-video-compressor-0.3.1-1-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>easy-video-compressor</Name>

@@ -95,7 +95,6 @@ APPS = [
          keywords=["unsloth", "llm", "model", "gpu", "ai"]),
     dict(pkg="easy-video-compressor", id="fr.julien68.EasyVideoCompressor",
          keywords=["video", "compress", "encode", "cut", "ffmpeg", "tinyvid"],
-         stock="video-x-generic",
          shot=("easy-video-compressor", "assets/screenshot.png")),
 ]
 

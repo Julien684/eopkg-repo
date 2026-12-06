@@ -131,7 +131,7 @@
   <summary>Simple video re-encoder: target file size, resolution presets, FPS, GPU encoding, embedded player and scene cutting (tinyvid clone)</summary>
   <pkgname>easy-video-compressor</pkgname>
   <developer id="fr.julien68"><name>Linuxon</name></developer>
-  <icon type="stock">video-x-generic</icon>
+  <icon type="cached" width="128" height="128">easy-video-compressor_easy-video-compressor.png</icon>
   <categories>
     <category>AudioVideo</category>
     <category>Video</category>

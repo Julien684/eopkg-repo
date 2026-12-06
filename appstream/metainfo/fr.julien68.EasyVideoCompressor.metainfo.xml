@@ -8,7 +8,7 @@
   <summary>Simple video re-encoder: target file size, resolution presets, FPS, GPU encoding, embedded player and scene cutting (tinyvid clone)</summary>
   <summary xml:lang="fr">Ré-encodeur vidéo simple : taille de fichier cible, préréglages de résolution, FPS, GPU, lecteur embarqué et découpe de scènes</summary>
   <launchable type="desktop-id">easy-video-compressor.desktop</launchable>
-  <icon type="stock">video-x-generic</icon>
+  <icon type="stock">easy-video-compressor</icon>
   <url type="homepage">https://depoa.julien68.fr/Linuxon/easy-video-compressor</url>
   <content_rating type="oars-1.1"/>
   <description>
@@ -33,6 +33,6 @@
     </screenshot>
   </screenshots>
   <releases>
-    <release version="0.3.0" date="2026-12-06"/>
+    <release version="0.3.1" date="2026-12-06"/>
   </releases>
 </component>
