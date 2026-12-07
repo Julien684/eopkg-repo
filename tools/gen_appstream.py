@@ -139,13 +139,21 @@ def latest_artifact(pkg):
     if not files:
         raise SystemExit(f"aucun .eopkg pour {pkg}")
 
-    def rel(p):
-        m = re.search(r"-(\d+)-1-x86_64\.eopkg$", p.name)
-        return int(m.group(1)) if m else -1
+    def key(p):
+        # Le nom ne suffit pas : ce dépôt mélange `<n>-<v>-<rel>-1-<arch>` et
+        # `<n>-<v>-<rel>-<arch>`. On lit donc version + release dans l'artefact,
+        # et on départage les ex æquo par la date de modification.
+        try:
+            with zipfile.ZipFile(p) as z:
+                meta = z.read("metadata.xml").decode("utf-8", "replace")
+            rel = int(re.search(r'<Update release="(\d+)"', meta).group(1))
+            ver = tuple(int(x) for x in re.findall(r"\d+", re.search(
+                r"<Version>([^<]+)</Version>", meta).group(1)))
+            return (rel, ver, p.stat().st_mtime)
+        except Exception:
+            return (-1, (), p.stat().st_mtime)
 
-    # Deux versions peuvent partager le même numéro de release (ex. 1.0.2-1 et
-    # 1.0.3-1) : on départage par la date de modification du fichier.
-    return max(files, key=lambda p: (rel(p), p.stat().st_mtime))
+    return max(files, key=key)
 
 
 def read_payload(pkg):
