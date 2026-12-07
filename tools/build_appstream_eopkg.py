@@ -24,12 +24,12 @@ AS = ROOT / "appstream"
 
 PACKAGE_NAME = "linuxon-appstream-catalog"
 VERSION = "1.0.0"
-RELEASE = 26          # ⚠ incrémenter à CHAQUE régénération du catalogue
+RELEASE = 27          # sequence propre au miroir GitHub
 DIST_RELEASE = 1
 ARCH = "x86_64"
 DIST_NAME = "Solus"
 BUILD_HOST = "solus-local"
-HOME_PAGE = "https://github.com/Julien684/eopkg-repo"
+HOME_PAGE = "https://depoa.julien68.fr/Linuxon/eopkg-repo"
 PACKAGER_NAME = "Julien"
 PACKAGER_EMAIL = "julien_solus@use.startmail.com"
 PART_OF = "desktop.core"
