@@ -24,7 +24,7 @@ AS = ROOT / "appstream"
 
 PACKAGE_NAME = "linuxon-appstream-catalog"
 VERSION = "1.0.0"
-RELEASE = 28          # sequence propre au miroir GitHub
+RELEASE = 29          # sequence propre au miroir GitHub
 DIST_RELEASE = 1
 ARCH = "x86_64"
 DIST_NAME = "Solus"
