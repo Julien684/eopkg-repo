@@ -13,7 +13,7 @@
   <content_rating type="oars-1.1"/>
   <description>
     <p>amv-converter is a small graphical Qt6 tool that batch-converts videos to the AMV format for cheap MP3/video players (160x120, 128x96, 176x144, 160x128). Add files or a whole folder, pick the quality and the resolution, then convert everything in sequence. The French audio track is selected automatically when present in the source. The AMV format is a RIFF/AMV/AVI hybrid that ffmpeg encodes natively (amv + adpcm_ima_amv codecs). Automatic letterboxing preserves the image aspect ratio. Requires ffmpeg and ffprobe in the PATH.</p>
-    <p xml:lang="fr">amv-converter est un petit convertisseur graphique (Qt6) qui transforme des vidéos au format AMV pour les petits lecteurs MP3/vidéo bon marché (160x120, 128x96, 176x144, 160x128). L'application est orientée par lots : on ajoute des fichiers ou un dossier entier, on choisit la qualite et la resolution, puis tout est converti a la suite avec une barre de progression et le temps restant. Le decodage peut etre confie au GPU (VAAPI, NVDEC, QSV) avec repli automatique sur le CPU ; l'encodeur AMV reste sur le CPU, faute d'encodeur materiel. L'audio francais est selectionne automatiquement s'il est present dans la source. Le format AMV est un hybride RIFF/AMV/AVI que ffmpeg encode nativement (codecs amv + adpcm_ima_amv). Le letterbox automatique preserve le ratio de l'image. Necessite ffmpeg et ffprobe dans le PATH.</p>
+    <p xml:lang="fr">amv-converter est un petit convertisseur graphique (Qt6) qui transforme des vidéos au format AMV pour les petits lecteurs MP3/vidéo bon marché (160x120, 128x96, 176x144, 160x128). L'application est orientée par lots : on ajoute des fichiers ou un dossier entier, on choisit la qualite et la resolution, le repertoire de destination des fichiers convertis, puis tout est converti a la suite avec une barre de progression et le temps restant calcules sur tout le lot. Le decodage peut etre confie au GPU (VAAPI, NVDEC, QSV) avec repli automatique sur le CPU ; l'encodeur AMV reste sur le CPU, faute d'encodeur materiel. L'audio francais est selectionne automatiquement s'il est present dans la source. Le format AMV est un hybride RIFF/AMV/AVI que ffmpeg encode nativement (codecs amv + adpcm_ima_amv). Le letterbox automatique preserve le ratio de l'image. Necessite ffmpeg et ffprobe dans le PATH.</p>
   </description>
   <categories>
     <category>AudioVideo</category>
@@ -32,6 +32,6 @@
     </screenshot>
   </screenshots>
   <releases>
-    <release version="0.2.0" date="2026-11-10"/>
+    <release version="0.3.0" date="2026-12-12"/>
   </releases>
 </component>
