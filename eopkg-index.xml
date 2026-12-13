@@ -393,6 +393,13 @@ Solus ni aux projets CachyOS, Zen ou Liquorix.]]></Description>
             <Dependency>dracut</Dependency>
             </RuntimeDependencies>
             <History>
+            <Update release="27">
+            <Date>2026-12-13</Date>
+            <Version>0.2.0</Version>
+            <Comment>solus-external-kernel-manager 0.2.0 rel27 : suppression blindee - le retrait d'un noyau balaie desormais /boot par version (dossier EFI du fournisseur + entrees de boot), tous nommages confondus ; fini les noyaux orphelins quand l'ancien outil cachy-kernel-manager utilisait d'autres conventions de nommage</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="26">
             <Date>2026-12-03</Date>
             <Version>0.2.0</Version>
@@ -468,10 +475,10 @@ Solus ni aux projets CachyOS, Zen ou Liquorix.]]></Description>
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>4346011</InstalledSize>
-            <PackageSize>1606413</PackageSize>
-            <PackageHash>51dbc0badc9a31c5e0224eff2d888ec72e57d699</PackageHash>
-            <PackageURI>s/solus-external-kernel-manager/solus-external-kernel-manager-0.2.0-26-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>4353891</InstalledSize>
+            <PackageSize>1608530</PackageSize>
+            <PackageHash>21dc9432407c397facda34b975195490d50cccf2</PackageHash>
+            <PackageURI>s/solus-external-kernel-manager/solus-external-kernel-manager-0.2.0-27-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>solus-external-kernel-manager</Name>
