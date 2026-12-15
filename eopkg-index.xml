@@ -907,8 +907,8 @@ Nécessite flatpak et util-linux (script). Écrit en Bash. LGPL/GPL v3.]]></Desc
             <History>
             <Update release="1">
             <Date>2026-12-15</Date>
-            <Version>1.2.0</Version>
-            <Comment>flatpak-update-booster 1.2.0 — premier paquet</Comment>
+            <Version>1.2.1</Version>
+            <Comment>flatpak-update-booster 1.2.1 — correctif barre de progression</Comment>
             <Name>Julien</Name>
             <Email>julien_solus@use.startmail.com</Email>
             </Update>
@@ -917,10 +917,10 @@ Nécessite flatpak et util-linux (script). Écrit en Bash. LGPL/GPL v3.]]></Desc
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>56646</InstalledSize>
-            <PackageSize>19979</PackageSize>
-            <PackageHash>f5fa58e2059fd66aa214831b762c1a358b9ff8a0</PackageHash>
-            <PackageURI>f/flatpak-update-booster/flatpak-update-booster-1.2.0-1-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>57984</InstalledSize>
+            <PackageSize>20478</PackageSize>
+            <PackageHash>589f7314c9d8eb1538df06ff824689a4fdbeb643</PackageHash>
+            <PackageURI>f/flatpak-update-booster/flatpak-update-booster-1.2.1-1-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>flatpak-update-booster</Name>
