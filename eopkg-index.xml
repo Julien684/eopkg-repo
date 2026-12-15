@@ -905,7 +905,7 @@ Nécessite flatpak et util-linux (script). Écrit en Bash. LGPL/GPL v3.]]></Desc
 
             </RuntimeDependencies>
             <History>
-            <Update release="1">
+            <Update release="2">
             <Date>2026-12-15</Date>
             <Version>1.2.1</Version>
             <Comment>flatpak-update-booster 1.2.1 — correctif barre de progression</Comment>
@@ -919,8 +919,8 @@ Nécessite flatpak et util-linux (script). Écrit en Bash. LGPL/GPL v3.]]></Desc
             <Architecture>x86_64</Architecture>
             <InstalledSize>57984</InstalledSize>
             <PackageSize>20478</PackageSize>
-            <PackageHash>589f7314c9d8eb1538df06ff824689a4fdbeb643</PackageHash>
-            <PackageURI>f/flatpak-update-booster/flatpak-update-booster-1.2.1-1-1-x86_64.eopkg</PackageURI>
+            <PackageHash>60ed2f469fd118003f10d429adbf66c9910382bf</PackageHash>
+            <PackageURI>f/flatpak-update-booster/flatpak-update-booster-1.2.1-2-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>flatpak-update-booster</Name>
