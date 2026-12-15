@@ -883,4 +883,52 @@ ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
                 </Packager>
             </Source>
         </Package>
+        <Package>
+            <Name>flatpak-update-booster</Name>
+            <Summary xml:lang="en"><![CDATA[Parallel updates for Flatpak apps and runtimes ? concurrent downloads, per-package progress bar]]></Summary>
+            <Summary xml:lang="fr"><![CDATA[Mise à jour parallèle des applications et runtimes Flatpak — téléchargement concurrent, barre de progression par paquet]]></Summary>
+            <Description xml:lang="en"><![CDATA[flatpak-update-booster updates installed Flatpak applications and runtimes in
+parallel, where ? flatpak update ? handles one package at a time. Each package
+is updated in its own process (bounded pool, --max-jobs), with grouped stale
+detection (remote-ls --updates), a per-package progress bar in terminals,
+logging and distinct exit codes. Requires flatpak and util-linux (script).
+Written in Bash. GPL v3.]]></Description>
+            <Description xml:lang="fr"><![CDATA[flatpak-update-booster met à jour en parallèle les applications et runtimes
+Flatpak installés, là où « flatpak update » traite un paquet à la fois.
+Chaque paquet est mis à jour dans son propre processus (pool borné, --max-jobs),
+avec détection groupée des paquets obsolètes (remote-ls --updates), barre de
+progression par paquet en terminal, journalisation et codes de sortie distincts.
+Nécessite flatpak et util-linux (script). Écrit en Bash. LGPL/GPL v3.]]></Description>
+            <PartOf>system.utilities</PartOf>
+            <License>GPL-3.0-or-later</License>
+            <RuntimeDependencies>
+
+            </RuntimeDependencies>
+            <History>
+            <Update release="1">
+            <Date>2026-12-15</Date>
+            <Version>1.2.0</Version>
+            <Comment>flatpak-update-booster 1.2.0 — premier paquet</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
+            </History>
+            <BuildHost>solus-local</BuildHost>
+            <Distribution>Solus</Distribution>
+            <DistributionRelease>1</DistributionRelease>
+            <Architecture>x86_64</Architecture>
+            <InstalledSize>56646</InstalledSize>
+            <PackageSize>19979</PackageSize>
+            <PackageHash>f5fa58e2059fd66aa214831b762c1a358b9ff8a0</PackageHash>
+            <PackageURI>f/flatpak-update-booster/flatpak-update-booster-1.2.0-1-1-x86_64.eopkg</PackageURI>
+            <PackageFormat>1.2</PackageFormat>
+            <Source>
+                <Name>flatpak-update-booster</Name>
+                <Homepage>https://depoa.julien68.fr/Linuxon/flatpak-update-booster</Homepage>
+                <Packager>
+                    <Name>Julien</Name>
+                    <Email>julien_solus@use.startmail.com</Email>
+                </Packager>
+            </Source>
+        </Package>
     </PISI>
