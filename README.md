@@ -2,8 +2,8 @@
 
 Repository EOPKG personnel pour les paquets Solus `amv-converter`,
 `btrfsmgr`, `btrfsmgr-gui`, `easy-video-compressor`, `eopkg-converter`,
-`nix-manager`, `ollama-manager-qt`, `solus-external-kernel-manager` et
-`unsloth-manager-qt`.
+`flatpak-update-booster`, `nix-manager`, `ollama-manager-qt`,
+`solus-external-kernel-manager` et `unsloth-manager-qt`.
 
 > **`deb-to-eopkg` a été retiré de ce dépôt.** Il est remplacé par
 > **[`eopkg-converter`](https://github.com/Julien684/eopkg-converter)**,
@@ -99,6 +99,11 @@ sudo eopkg install easy-video-compressor
 **[eopkg-converter](https://depoa.julien68.fr/Linuxon/eopkg-converter)** — convertit un `.deb` ou un `.rpm` en `.eopkg`, avec interface graphique Qt6. **Remplace `deb-to-eopkg`** (archivé).
 ```bash
 sudo eopkg install eopkg-converter
+```
+
+**[flatpak-update-booster](https://depoa.julien68.fr/Linuxon/flatpak-update-booster)** — télécharge les mises à jour Flatpak en parallèle (bash), avec barre de progression par paquet
+```bash
+sudo eopkg install flatpak-update-booster
 ```
 
 **[ollama-manager-qt](https://depoa.julien68.fr/Linuxon/ollama-manager-qt)** — gestionnaire de modèles Ollama (Qt6)
@@ -260,6 +265,7 @@ Après avoir déposé un nouveau `.eopkg` dans le bon sous-dossier
 | btrfsmgr-gui   | https://depoa.julien68.fr/Linuxon/btrfsmgr-gui |
 | eopkg-converter | https://depoa.julien68.fr/Linuxon/eopkg-converter |
 | easy-video-compressor | https://depoa.julien68.fr/Linuxon/easy-video-compressor |
+| flatpak-update-booster | https://depoa.julien68.fr/Linuxon/flatpak-update-booster |
 | nix-manager    | https://depoa.julien68.fr/Linuxon/nix-manager |
 | ollama-manager-qt | https://depoa.julien68.fr/Linuxon/ollama-manager-qt |
 | solus-external-kernel-manager | https://depoa.julien68.fr/Linuxon/solus-external-kernel-manager |
