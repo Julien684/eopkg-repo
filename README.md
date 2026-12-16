@@ -1,8 +1,9 @@
 # eopkg-repo — Linuxon / Solus EOPKG Repository
 
 Repository EOPKG personnel pour les paquets Solus `amv-converter`, `btrfsmgr`,
-`btrfsmgr-gui`, `easy-video-compressor`, `eopkg-converter`, `nix-manager`,
-`ollama-manager-qt`, `solus-external-kernel-manager` et `unsloth-manager-qt`.
+`btrfsmgr-gui`, `easy-video-compressor`, `eopkg-converter`,
+`flatpak-update-booster`, `nix-manager`, `ollama-manager-qt`,
+`solus-external-kernel-manager` et `unsloth-manager-qt`.
 
 > **`deb-to-eopkg` a été retiré de ce dépôt.** Il est remplacé par
 > **[`eopkg-converter`](https://github.com/Julien684/eopkg-converter)**,
@@ -98,6 +99,11 @@ sudo eopkg install easy-video-compressor
 **[eopkg-converter](https://github.com/Julien684/eopkg-converter)** — convertit un `.deb` ou un `.rpm` en `.eopkg`, avec interface graphique Qt6. **Remplace `deb-to-eopkg`** (archivé).
 ```bash
 sudo eopkg install eopkg-converter
+```
+
+**[flatpak-update-booster](https://github.com/Julien684/flatpak-update-booster)** — télécharge les mises à jour Flatpak en parallèle (bash), avec barre de progression par paquet
+```bash
+sudo eopkg install flatpak-update-booster
 ```
 
 **[ollama-manager-qt](https://github.com/Julien684/ollama-manager-qt)** — gestionnaire de modèles Ollama (Qt6)
@@ -260,6 +266,7 @@ Après avoir déposé un nouveau `.eopkg` dans le bon sous-dossier
 | btrfsmgr-gui   | https://github.com/Julien684/btrfsmgr-gui |
 | easy-video-compressor | https://github.com/Julien684/easy-video-compressor |
 | eopkg-converter | https://github.com/Julien684/eopkg-converter |
+| flatpak-update-booster | https://github.com/Julien684/flatpak-update-booster |
 | nix-manager    | https://github.com/Julien684/nix-manager |
 | ollama-manager-qt | https://github.com/Julien684/ollama-manager-qt |
 | solus-external-kernel-manager | https://github.com/Julien684/solus-external-kernel-manager |
