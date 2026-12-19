@@ -522,43 +522,8 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
 
             </RuntimeDependencies>
             <History>
-            <Update release="33">
-            <Date>2026-12-12</Date>
-            <Version>1.0.0</Version>
-            <Comment>catalogue AppStream : fiche amv-converter 0.3.1</Comment>
-            <Name>Julien</Name>
-            <Email>julien_solus@use.startmail.com</Email>
-            </Update>
-            <Update release="32">
-            <Date>2026-12-12</Date>
-            <Version>1.0.0</Version>
-            <Comment>catalogue 32 : amv-converter 0.3.0</Comment>
-            <Name>Julien</Name>
-            <Email>julien_solus@use.startmail.com</Email>
-            </Update>
-            <Update release="31">
-            <Date>2026-12-07</Date>
-            <Version>1.0.0</Version>
-            <Comment>catalogue 31 : easy-video-compressor 0.3.4</Comment>
-            <Name>Julien</Name>
-            <Email>julien_solus@use.startmail.com</Email>
-            </Update>
-            <Update release="30">
-            <Date>2026-12-07</Date>
-            <Version>1.0.0</Version>
-            <Comment>catalogue 30 : easy-video-compressor 0.3.3</Comment>
-            <Name>Julien</Name>
-            <Email>julien_solus@use.startmail.com</Email>
-            </Update>
-            <Update release="29">
-            <Date>2026-12-07</Date>
-            <Version>1.0.0</Version>
-            <Comment>catalogue 29 : easy-video-compressor 0.3.2</Comment>
-            <Name>Julien</Name>
-            <Email>julien_solus@use.startmail.com</Email>
-            </Update>
-            <Update release="28">
-            <Date>2026-12-06</Date>
+            <Update release="34">
+            <Date>2026-12-19</Date>
             <Version>1.0.0</Version>
             <Comment>linuxon-appstream-catalog 1.0.0 : catalogue AppStream du depot (Discover / GNOME Software)</Comment>
             <Name>Julien</Name>
@@ -569,10 +534,10 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>85456</InstalledSize>
-            <PackageSize>86624</PackageSize>
-            <PackageHash>493cd8cc56a41885ccf2902a0e02e8bff894be67</PackageHash>
-            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-33-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>85458</InstalledSize>
+            <PackageSize>86637</PackageSize>
+            <PackageHash>be9d1500dae73086ff0e9d71bd2b55e53c3fa5e3</PackageHash>
+            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-34-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>linuxon-appstream-catalog</Name>
@@ -836,6 +801,13 @@ ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
             <Dependency>ffmpeg</Dependency>
             </RuntimeDependencies>
             <History>
+            <Update release="5">
+            <Date>2026-12-19</Date>
+            <Version>0.3.5</Version>
+            <Comment>0.3.5 : case Decoupe dans Compresser, fix audio et concat multi-segments</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="4">
             <Date>2026-12-07</Date>
             <Version>0.3.4</Version>
@@ -869,10 +841,10 @@ ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>1265520</InstalledSize>
-            <PackageSize>402421</PackageSize>
-            <PackageHash>316b54b4fceb52c3567b6b116b55f9dd29a96b87</PackageHash>
-            <PackageURI>e/easy-video-compressor/easy-video-compressor-0.3.4-4-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>1284643</InstalledSize>
+            <PackageSize>406147</PackageSize>
+            <PackageHash>67857be5f69364a824bc64739bd42a11f62b1085</PackageHash>
+            <PackageURI>e/easy-video-compressor/easy-video-compressor-0.3.5-5-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>easy-video-compressor</Name>
