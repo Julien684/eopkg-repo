@@ -522,6 +522,13 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
 
             </RuntimeDependencies>
             <History>
+            <Update release="35">
+            <Date>2026-12-19</Date>
+            <Version>1.0.0</Version>
+            <Comment>catalogue AppStream régénéré (easy-video-compressor 0.3.6)</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="34">
             <Date>2026-12-19</Date>
             <Version>1.0.0</Version>
@@ -536,8 +543,8 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Architecture>x86_64</Architecture>
             <InstalledSize>85458</InstalledSize>
             <PackageSize>86637</PackageSize>
-            <PackageHash>be9d1500dae73086ff0e9d71bd2b55e53c3fa5e3</PackageHash>
-            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-34-1-x86_64.eopkg</PackageURI>
+            <PackageHash>90a66d052cf496a39c67945fdc7943c8c83d3ea4</PackageHash>
+            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-35-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>linuxon-appstream-catalog</Name>
@@ -770,8 +777,14 @@ the video bitrate automatically from the duration, with optional forced
 resolution (width), resolution presets (4K, 1080p, 720p, 480p), a keep-aspect-
 ratio option with a dynamically updated height, forced FPS, GPU encoding
 (VAAPI, NVENC, QSV) or CPU (libx264), adjustable quality preset and audio
-bitrate, and a configurable output folder (defaults to the source folder,
-output named [name]-compresser.mp4). Cut provides an embedded video player
+bitrate, and a configurable output folder (defaults to the source folder). The
+output format is selectable (Original by default — the source file's extension
+is kept — or MP4, MKV, MOV, AVI, TS), and the output is named
+[name]-compresser.<ext>. The target-size, resolution and FPS checkboxes tick
+automatically as soon as a value is typed into their field, and can be unticked
+again manually. A « Découpe » checkbox lets Compress re-encode only the
+segments kept in the Cut tab, in a single pass, with the target size computed
+over the kept duration. Cut provides an embedded video player
 (play/pause/stop, seek slider, timecode, volume) with mark start/end buttons,
 a segment list, and produces a file containing only the kept segments,
 re-encoded frame-accurately (trim + concat filter), on CPU or GPU. Media
@@ -785,8 +798,14 @@ résolution imposée (largeur), des préréglages de résolution (4K, 1080p, 720
 480p), une option de conservation du ratio avec hauteur mise à jour
 dynamiquement, des FPS imposés, un encodage GPU (VAAPI, NVENC, QSV) ou CPU
 (libx264), un préréglage de qualité et un débit audio réglables, plus un
-dossier de sortie configurable (par défaut celui du fichier source, sortie
-nommée [nom]-compresser.mp4). Couper fournit un lecteur vidéo embarqué
+dossier de sortie configurable (par défaut celui du fichier source). Le format
+de sortie est sélectionnable (Original par défaut — l'extension du fichier
+source est conservée — ou MP4, MKV, MOV, AVI, TS) et la sortie est nommée
+[nom]-compresser.<ext>. Les cases taille cible, résolution et FPS se cochent
+automatiquement dès qu'une valeur est saisie dans leur champ, et restent
+décochables manuellement. La case « Découpe » permet de ré-encoder uniquement
+les passages retenus dans l'onglet Couper, en une seule passe, avec la taille
+cible calculée sur la durée conservée. Couper fournit un lecteur vidéo embarqué
 (lecture/pause/stop, slider de position, timecode, volume) avec des boutons de
 marquage début/fin, une liste de segments, et produit un fichier contenant
 uniquement les passages retenus, ré-encodés avec précision (filtre trim +
@@ -801,6 +820,13 @@ ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
             <Dependency>ffmpeg</Dependency>
             </RuntimeDependencies>
             <History>
+            <Update release="6">
+            <Date>2026-12-19</Date>
+            <Version>0.3.6</Version>
+            <Comment>0.3.6 : option format de sortie + auto-coche des cases</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="5">
             <Date>2026-12-19</Date>
             <Version>0.3.5</Version>
@@ -841,10 +867,10 @@ ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>1284643</InstalledSize>
-            <PackageSize>406147</PackageSize>
-            <PackageHash>67857be5f69364a824bc64739bd42a11f62b1085</PackageHash>
-            <PackageURI>e/easy-video-compressor/easy-video-compressor-0.3.5-5-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>1309076</InstalledSize>
+            <PackageSize>414160</PackageSize>
+            <PackageHash>dd02ca40a1b5581a26dfff16f7ec5a314ae9fc69</PackageHash>
+            <PackageURI>e/easy-video-compressor/easy-video-compressor-0.3.6-6-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>easy-video-compressor</Name>
