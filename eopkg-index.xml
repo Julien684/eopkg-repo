@@ -562,9 +562,9 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>85457</InstalledSize>
-            <PackageSize>86636</PackageSize>
-            <PackageHash>984a6d7a02f9d4f88d1ce66f13497219a2ee0066</PackageHash>
+            <InstalledSize>85461</InstalledSize>
+            <PackageSize>86633</PackageSize>
+            <PackageHash>2721700f868ce4496cdad7b78414c5a13634b197</PackageHash>
             <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-38-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>

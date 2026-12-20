@@ -9,7 +9,7 @@
   <summary xml:lang="fr">Qt6 GUI pour gérer des modèles Unsloth Studio, VRAM/RAM, et le contexte du modèle</summary>
   <launchable type="desktop-id">unsloth-manager-qt.desktop</launchable>
   <icon type="stock">fr.julien68.UnslothStudioManager</icon>
-  <url type="homepage">https://depoa.julien68.fr/Linuxon/unsloth-manager-qt</url>
+  <url type="homepage">https://github.com/Julien684/unsloth-manager-qt</url>
   <content_rating type="oars-1.1"/>
   <description>
     <p>Qt6 GUI for managing Unsloth Studio models, VRAM/RAM, and model context Unsloth Studio Manager is a graphical tool to manage an Unsloth Studio server: list available models, monitor GPU/CPU/RAM usage, load and unload models, and check/install GGUF model updates.</p>
