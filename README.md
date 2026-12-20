@@ -30,17 +30,17 @@ Le CDN Solus officiel (`cdn.getsol.us`) utilise aussi le **hash brut seul** :
 URL publique :
 
 ```
-https://depoa.julien68.fr/Linuxon/eopkg-repo/raw/branch/main/eopkg-index.xml
+https://raw.githubusercontent.com/Julien684/eopkg-repo/main/eopkg-index.xml
 ```
 
 > Les fichiers bruts (index et `.eopkg`) sont servis par
-> `depoa.julien68.fr/…/raw/branch/main/`, sans authentification.
+> `raw.githubusercontent.com/Julien684/…/main/`, sans authentification.
 
 ### Commandes (eopkg 5.0)
 
 #### Ajouter le dépôt et activer Discover / GNOME Software
 ```bash
-sudo eopkg add-repo linuxon https://depoa.julien68.fr/Linuxon/eopkg-repo/raw/branch/main/eopkg-index.xml
+sudo eopkg add-repo linuxon https://raw.githubusercontent.com/Julien684/eopkg-repo/main/eopkg-index.xml
 sudo eopkg update-repo
 sudo eopkg install linuxon-appstream-catalog
 sudo appstreamcli refresh --source=os
@@ -76,57 +76,57 @@ sudo eopkg list-repo
 
 Un bloc par paquet ; chaque lien mène à la page du projet.
 
-**[amv-converter](https://depoa.julien68.fr/Linuxon/amv-converter)** — convertit une vidéo en AMV pour petits lecteurs MP3/vidéo
+**[amv-converter](https://github.com/Julien684/amv-converter)** — convertit une vidéo en AMV pour petits lecteurs MP3/vidéo
 ```bash
 sudo eopkg install amv-converter
 ```
 
-**[btrfsmgr](https://depoa.julien68.fr/Linuxon/btrfsmgr)** — gestionnaire Btrfs (CLI)
+**[btrfsmgr](https://github.com/Julien684/btrfsmgr)** — gestionnaire Btrfs (CLI)
 ```bash
 sudo eopkg install btrfsmgr
 ```
 
-**[btrfsmgr-gui](https://depoa.julien68.fr/Linuxon/btrfsmgr-gui)** — interface graphique de btrfsmgr (Qt6)
+**[btrfsmgr-gui](https://github.com/Julien684/btrfsmgr-gui)** — interface graphique de btrfsmgr (Qt6)
 ```bash
 sudo eopkg install btrfsmgr-gui
 ```
 
-**[easy-video-compressor](https://depoa.julien68.fr/Linuxon/easy-video-compressor)** — ré-encodeur vidéo simple : taille cible, préréglages de résolution, FPS, GPU, lecteur embarqué et découpe de scènes (clone de tinyvid, Qt6)
+**[easy-video-compressor](https://github.com/Julien684/easy-video-compressor)** — ré-encodeur vidéo simple : taille cible, préréglages de résolution, FPS, GPU, lecteur embarqué et découpe de scènes (clone de tinyvid, Qt6)
 ```bash
 sudo eopkg install easy-video-compressor
 ```
 
-**[eopkg-converter](https://depoa.julien68.fr/Linuxon/eopkg-converter)** — convertit un `.deb` ou un `.rpm` en `.eopkg`, avec interface graphique Qt6. **Remplace `deb-to-eopkg`** (archivé).
+**[eopkg-converter](https://github.com/Julien684/eopkg-converter)** — convertit un `.deb` ou un `.rpm` en `.eopkg`, avec interface graphique Qt6. **Remplace `deb-to-eopkg`** (archivé).
 ```bash
 sudo eopkg install eopkg-converter
 ```
 
-**[flatpak-update-booster](https://depoa.julien68.fr/Linuxon/flatpak-update-booster)** — télécharge les mises à jour Flatpak en parallèle (bash), avec barre de progression par paquet
+**[flatpak-update-booster](https://github.com/Julien684/flatpak-update-booster)** — télécharge les mises à jour Flatpak en parallèle (bash), avec barre de progression par paquet
 ```bash
 sudo eopkg install flatpak-update-booster
 ```
 
-**[ollama-manager-qt](https://depoa.julien68.fr/Linuxon/ollama-manager-qt)** — gestionnaire de modèles Ollama (Qt6)
+**[ollama-manager-qt](https://github.com/Julien684/ollama-manager-qt)** — gestionnaire de modèles Ollama (Qt6)
 ```bash
 sudo eopkg install ollama-manager-qt
 ```
 
-**[solus-external-kernel-manager](https://depoa.julien68.fr/Linuxon/solus-external-kernel-manager)** — installe des noyaux CachyOS / Zen / Liquorix sur Solus (Qt6)
+**[solus-external-kernel-manager](https://github.com/Julien684/solus-external-kernel-manager)** — installe des noyaux CachyOS / Zen / Liquorix sur Solus (Qt6)
 ```bash
 sudo eopkg install solus-external-kernel-manager
 ```
 
-**[nix-manager](https://depoa.julien68.fr/Linuxon/nix-manager)** — installe et gère Nix et ses paquets sur Solus (Qt6)
+**[nix-manager](https://github.com/Julien684/nix-manager)** — installe et gère Nix et ses paquets sur Solus (Qt6)
 ```bash
 sudo eopkg install nix-manager
 ```
 
-**[unsloth-manager-qt](https://depoa.julien68.fr/Linuxon/unsloth-manager-qt)** — interface Qt6 pour gérer un serveur Unsloth Studio : modèles, VRAM/RAM et contexte (moniteur GPU/CPU/RAM)
+**[unsloth-manager-qt](https://github.com/Julien684/unsloth-manager-qt)** — interface Qt6 pour gérer un serveur Unsloth Studio : modèles, VRAM/RAM et contexte (moniteur GPU/CPU/RAM)
 ```bash
 sudo eopkg install unsloth-manager-qt
 ```
 
-**[linuxon-appstream-catalog](https://depoa.julien68.fr/Linuxon/eopkg-repo)** — métadonnées AppStream : rend les applications du dépôt visibles dans Discover / GNOME Software
+**[linuxon-appstream-catalog](https://github.com/Julien684/eopkg-repo)** — métadonnées AppStream : rend les applications du dépôt visibles dans Discover / GNOME Software
 ```bash
 sudo eopkg install linuxon-appstream-catalog
 sudo appstreamcli refresh --source=os
@@ -260,13 +260,13 @@ Après avoir déposé un nouveau `.eopkg` dans le bon sous-dossier
 
 | Paquet         | Gitea                                                            |
 |----------------|------------------------------------------------------------------|
-| amv-converter  | https://depoa.julien68.fr/Linuxon/amv-converter |
-| btrfsmgr       | https://depoa.julien68.fr/Linuxon/btrfsmgr |
-| btrfsmgr-gui   | https://depoa.julien68.fr/Linuxon/btrfsmgr-gui |
-| eopkg-converter | https://depoa.julien68.fr/Linuxon/eopkg-converter |
-| easy-video-compressor | https://depoa.julien68.fr/Linuxon/easy-video-compressor |
-| flatpak-update-booster | https://depoa.julien68.fr/Linuxon/flatpak-update-booster |
-| nix-manager    | https://depoa.julien68.fr/Linuxon/nix-manager |
-| ollama-manager-qt | https://depoa.julien68.fr/Linuxon/ollama-manager-qt |
-| solus-external-kernel-manager | https://depoa.julien68.fr/Linuxon/solus-external-kernel-manager |
-| unsloth-manager-qt | https://depoa.julien68.fr/Linuxon/unsloth-manager-qt |
+| amv-converter  | https://github.com/Julien684/amv-converter |
+| btrfsmgr       | https://github.com/Julien684/btrfsmgr |
+| btrfsmgr-gui   | https://github.com/Julien684/btrfsmgr-gui |
+| eopkg-converter | https://github.com/Julien684/eopkg-converter |
+| easy-video-compressor | https://github.com/Julien684/easy-video-compressor |
+| flatpak-update-booster | https://github.com/Julien684/flatpak-update-booster |
+| nix-manager    | https://github.com/Julien684/nix-manager |
+| ollama-manager-qt | https://github.com/Julien684/ollama-manager-qt |
+| solus-external-kernel-manager | https://github.com/Julien684/solus-external-kernel-manager |
+| unsloth-manager-qt | https://github.com/Julien684/unsloth-manager-qt |
