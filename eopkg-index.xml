@@ -522,6 +522,13 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
 
             </RuntimeDependencies>
             <History>
+            <Update release="37">
+            <Date>2026-12-20</Date>
+            <Version>1.0.0</Version>
+            <Comment>catalogue AppStream régénéré (easy-video-compressor 0.3.8)</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="36">
             <Date>2026-12-20</Date>
             <Version>1.0.0</Version>
@@ -550,8 +557,8 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Architecture>x86_64</Architecture>
             <InstalledSize>85457</InstalledSize>
             <PackageSize>86635</PackageSize>
-            <PackageHash>80d45081fe32f20b411dddc7ce47da62b4c5073f</PackageHash>
-            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-36-1-x86_64.eopkg</PackageURI>
+            <PackageHash>26f9a1e118f7f113c721702f0e7b7ba2aa760a42</PackageHash>
+            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-37-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>linuxon-appstream-catalog</Name>
@@ -836,6 +843,13 @@ ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
             <Dependency>ffmpeg</Dependency>
             </RuntimeDependencies>
             <History>
+            <Update release="8">
+            <Date>2026-12-20</Date>
+            <Version>0.3.8</Version>
+            <Comment>0.3.8 : fix des 4 boutons de navigation invisibles (onglet Couper) + bouton Découper (lossless)</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="7">
             <Date>2026-12-20</Date>
             <Version>0.3.7</Version>
@@ -890,10 +904,10 @@ ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>1379622</InstalledSize>
-            <PackageSize>435564</PackageSize>
-            <PackageHash>d771230d7ddf2acd64ae12bb94d87a3632dc78ca</PackageHash>
-            <PackageURI>e/easy-video-compressor/easy-video-compressor-0.3.7-7-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>1380039</InstalledSize>
+            <PackageSize>435680</PackageSize>
+            <PackageHash>6448731ff7433560ea4a5e8930a9ba3799f9fbcf</PackageHash>
+            <PackageURI>e/easy-video-compressor/easy-video-compressor-0.3.8-8-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>easy-video-compressor</Name>
