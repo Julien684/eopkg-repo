@@ -954,6 +954,13 @@ Nécessite flatpak et util-linux (script). Écrit en Bash. LGPL/GPL v3.]]></Desc
 
             </RuntimeDependencies>
             <History>
+            <Update release="5">
+            <Date>2026-12-23</Date>
+            <Version>1.2.4</Version>
+            <Comment>flatpak-update-booster 1.2.4 — détecte aussi les mises à jour des runtimes/extensions (parité Discover)</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="4">
             <Date>2026-12-15</Date>
             <Version>1.2.3</Version>
@@ -966,10 +973,10 @@ Nécessite flatpak et util-linux (script). Écrit en Bash. LGPL/GPL v3.]]></Desc
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>61011</InstalledSize>
-            <PackageSize>21509</PackageSize>
-            <PackageHash>76bf03b98d5610d36c8ef40877f098b5c2edf71e</PackageHash>
-            <PackageURI>f/flatpak-update-booster/flatpak-update-booster-1.2.3-4-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>64210</InstalledSize>
+            <PackageSize>22564</PackageSize>
+            <PackageHash>1b81234b51cd9096be1fa0ce7d16fd9f6f1fcae0</PackageHash>
+            <PackageURI>f/flatpak-update-booster/flatpak-update-booster-1.2.4-5-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>flatpak-update-booster</Name>
