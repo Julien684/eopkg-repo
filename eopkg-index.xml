@@ -522,6 +522,13 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
 
             </RuntimeDependencies>
             <History>
+            <Update release="40">
+            <Date>2026-12-28</Date>
+            <Version>1.0.0</Version>
+            <Comment>catalogue AppStream 40 : easy-video-compressor 0.3.11</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="39">
             <Date>2026-12-28</Date>
             <Version>1.0.0</Version>
@@ -571,8 +578,8 @@ installation ou mise à jour de ce paquet, rafraîchir le cache AppStream avec
             <Architecture>x86_64</Architecture>
             <InstalledSize>85461</InstalledSize>
             <PackageSize>86633</PackageSize>
-            <PackageHash>1f739bd20d69b9f5705df2f578de63db446770da</PackageHash>
-            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-39-1-x86_64.eopkg</PackageURI>
+            <PackageHash>ded395a62e1c66cf524f88b48145ec061ee66911</PackageHash>
+            <PackageURI>l/linuxon-appstream-catalog/linuxon-appstream-catalog-1.0.0-40-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>linuxon-appstream-catalog</Name>
@@ -857,6 +864,13 @@ ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
             <Dependency>ffmpeg</Dependency>
             </RuntimeDependencies>
             <History>
+            <Update release="11">
+            <Date>2026-12-28</Date>
+            <Version>0.3.11</Version>
+            <Comment>0.3.11 : FPS 90000 corrige (vignette attached_pic ignoree, premier flux video seul) + version dans le titre ; voir le skill ffmpeg-target-size-encoding</Comment>
+            <Name>Julien</Name>
+            <Email>julien_solus@use.startmail.com</Email>
+            </Update>
             <Update release="10">
             <Date>2026-12-28</Date>
             <Version>0.3.10</Version>
@@ -932,10 +946,10 @@ ffmpeg et Qt6 (qt6-base-gui et qt6-multimedia sur Solus).]]></Description>
             <Distribution>Solus</Distribution>
             <DistributionRelease>1</DistributionRelease>
             <Architecture>x86_64</Architecture>
-            <InstalledSize>1379960</InstalledSize>
-            <PackageSize>435968</PackageSize>
-            <PackageHash>49d8e98fcdccc1ae5d6527cddea5722fc8531bde</PackageHash>
-            <PackageURI>e/easy-video-compressor/easy-video-compressor-0.3.10-10-1-x86_64.eopkg</PackageURI>
+            <InstalledSize>1379578</InstalledSize>
+            <PackageSize>435753</PackageSize>
+            <PackageHash>464ff878e3945f08cb15abc79e05189b75ef4809</PackageHash>
+            <PackageURI>e/easy-video-compressor/easy-video-compressor-0.3.11-11-1-x86_64.eopkg</PackageURI>
             <PackageFormat>1.2</PackageFormat>
             <Source>
                 <Name>easy-video-compressor</Name>
